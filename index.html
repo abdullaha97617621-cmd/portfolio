@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdullah Mohamed Abohessien | Data Analyst & BI Developer</title>
+  <meta name="description" content="Portfolio of Abdullah Mohamed Abohessien — Junior Data Analyst & Business Intelligence Developer specializing in SQL Data Warehousing, Power BI, Tableau, and Python ETL." />
+  <meta property="og:title" content="Abdullah Mohamed Abohessien | Data Analyst & BI Developer" />
+  <meta property="og:description" content="SQL Data Warehousing, Power BI, Tableau, and Python ETL portfolio showcasing commercial BI suites, energy analytics, and macroeconomic dashboards." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0B0B0B" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0B0B'/%3E%3Ccircle cx='32' cy='32' r='23' fill='none' stroke='%238B0D1A' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23F5F2ED' font-family='Georgia, serif' font-weight='700' font-size='28'%3EA%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script defer src="./js/data.js"></script>
+  <script defer src="./js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Abdullah Mohamed Abohessien Home">
+        <span class="brand-serif">Abdullah</span><span class="brand-dot" aria-hidden="true">.</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="nav-preview-cv">
+          <span>Preview CV</span>
+        </button>
+        <a href="./assets/docs/Abdullah_Mohamed_Abohessien_CV.pdf" download="Abdullah_Mohamed_Abohessien_CV.pdf" class="btn btn-crimson btn-sm hide-xs">
+          <span>Download CV</span>
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        </a>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme" title="Toggle Dark / Light Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#experience" class="mobile-nav-link">Experience</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#skills" class="mobile-nav-link">Skills</a>
+        <a href="#education" class="mobile-nav-link">Education</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+      <div class="mobile-drawer-actions">
+        <button type="button" class="btn btn-outline btn-full" id="mobile-preview-cv">Preview CV</button>
+        <a href="./assets/docs/Abdullah_Mohamed_Abohessien_CV.pdf" download="Abdullah_Mohamed_Abohessien_CV.pdf" class="btn btn-crimson btn-full">Download CV (PDF)</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero / Cover Section -->
+    <section class="hero-section" id="hero">
+      <div class="container">
+        <div class="hero-frame">
+          <div class="hero-ambient" aria-hidden="true"></div>
+
+          <!-- Top Specialty Pill Bar -->
+          <div class="hero-strip">
+            <span class="strip-item">SQL Data Warehousing</span>
+            <span class="strip-dot" aria-hidden="true">•</span>
+            <span class="strip-item">Power BI</span>
+            <span class="strip-dot" aria-hidden="true">•</span>
+            <span class="strip-item">Tableau</span>
+            <span class="strip-dot" aria-hidden="true">•</span>
+            <span class="strip-item">Python ETL</span>
+            <span class="strip-dot" aria-hidden="true">•</span>
+            <span class="strip-item">Dimensional Modeling</span>
+            <span class="strip-dot" aria-hidden="true">•</span>
+            <span class="strip-item">KPI Storytelling</span>
+          </div>
+
+          <div class="hero-backdrop-word" aria-hidden="true">ANALYTICS</div>
+
+          <div class="hero-grid">
+            <!-- Left Main Editorial Column -->
+            <div class="hero-copy">
+              <div class="eyebrow">
+                <span class="eyebrow-line" aria-hidden="true"></span>
+                <span>Junior Data Analyst &amp; BI Developer · Egypt</span>
+              </div>
+
+              <h1 class="hero-title">
+                <span class="hero-title-condensed">TURNING RAW DATA</span>
+                <span class="hero-title-row">
+                  <span class="hero-title-condensed">INTO</span>
+                  <em class="hero-title-serif">Decisions.</em>
+                </span>
+              </h1>
+
+              <p class="hero-subtitle">
+                I’m <strong>Abdullah Mohamed Abohessien</strong>—building star-schema SQL Server warehouses, Python ETL pipelines, and executive Power BI &amp; Tableau dashboards that make business performance unmistakable.
+              </p>
+
+              <div class="hero-cta-row">
+                <a href="#projects" class="btn btn-crimson">
+                  <span>View Projects</span>
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </a>
+                <button type="button" class="btn btn-outline" id="hero-preview-cv">
+                  <span>Preview CV</span>
+                </button>
+                <a href="./assets/docs/Abdullah_Mohamed_Abohessien_CV.pdf" download="Abdullah_Mohamed_Abohessien_CV.pdf" class="btn btn-ghost">
+                  <span>Download PDF</span>
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                </a>
+              </div>
+
+              <!-- Quick Credibility Metrics -->
+              <div class="hero-metrics">
+                <div class="metric-item">
+                  <span class="metric-num">6</span>
+                  <span class="metric-label">End-to-End BI &amp; DWH Projects</span>
+                </div>
+                <div class="metric-divider" aria-hidden="true"></div>
+                <div class="metric-item">
+                  <span class="metric-num">3+</span>
+                  <span class="metric-label">Training Tracks &amp; Freelance</span>
+                </div>
+                <div class="metric-divider" aria-hidden="true"></div>
+                <div class="metric-item">
+                  <span class="metric-num">3.0</span>
+                  <span class="metric-label">GPA · B.Sc. AI &amp; Big Data</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Overlapping Contrast Panel + Editorial Portrait -->
+            <div class="hero-showcase">
+              <div class="contrast-panel">
+                <div class="panel-top">
+                  <span class="availability-pill">
+                    <span class="pulse-dot" aria-hidden="true"></span>
+                    <span>Available for Full-Time Roles</span>
+                  </span>
+                  <span class="panel-tag">DATA &amp; BI</span>
+                </div>
+
+                <div class="portrait-stage">
+                  <div class="orbital-arc" aria-hidden="true"></div>
+                  <div class="portrait-frame">
+                    <img
+                      src="./assets/portrait/abdullah-cover.jpg"
+                      alt="Portrait of Abdullah Mohamed Abohessien"
+                      class="portrait-img"
+                      loading="eager"
+                    />
+                    <div class="portrait-vignette" aria-hidden="true"></div>
+                  </div>
+                </div>
+
+                <div class="panel-meta">
+                  <div class="panel-identity">
+                    <span class="panel-name">Abdullah M. Abohessien</span>
+                    <span class="panel-loc">Sadat City / Beheira, Egypt</span>
+                  </div>
+                  <div class="panel-links" aria-label="Quick profile links">
+                    <a href="https://www.linkedin.com/in/abdullahmohamed9" target="_blank" rel="noopener noreferrer" class="mini-link" title="LinkedIn">in</a>
+                    <a href="https://github.com/abdullaha97617621-cmd" target="_blank" rel="noopener noreferrer" class="mini-link" title="GitHub">GH</a>
+                    <a href="https://khamsat.com/user/abdullahabuhussien99" target="_blank" rel="noopener noreferrer" class="mini-link" title="Khamsat">KH</a>
+                    <a href="https://mostaql.com/u/Abdulla7666" target="_blank" rel="noopener noreferrer" class="mini-link" title="Mostaql">MQ</a>
+                    <a href="https://nafezly.com/u/AbdullahAboHussein" target="_blank" rel="noopener noreferrer" class="mini-link" title="Nafezly">NF</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Bio Strip inside Hero Frame -->
+          <div class="hero-bottom-bar">
+            <p class="hero-bottom-note">
+              Pursuing B.Sc. in Artificial Intelligence &amp; Big Data · Completed DEPI Data Analysis &amp; Samsung Innovation Campus Python tracks · Delivering client reporting on Khamsat, Mostaql &amp; Nafezly.
+            </p>
+            <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+              <span>Scroll</span>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section hairline-top" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 / ABOUT</span>
+          <h2 class="section-title">Data rigor meets <em class="serif-accent">executive clarity</em>.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="lead-text">
+              I bridge the engineering layer of data with decision-ready business intelligence—modeling clean relational &amp; dimensional schemas first, automating reproducible ETL workflows in Python, and surfacing KPIs executives can act on immediately.
+            </p>
+            <p class="body-text">
+              Currently pursuing a <strong>B.Sc. in Artificial Intelligence and Big Data</strong> at Sadat City National University, I completed intensive technical tracks with the <strong>Digital Egypt Pioneers Initiative (DEPI)</strong> in Data Analysis and <strong>Samsung Innovation Campus</strong> in Python programming, alongside active freelance BI delivery for commercial clients across <strong>Khamsat, Mostaql, and Nafezly</strong>.
+            </p>
+
+            <div class="about-facts">
+              <div class="fact-box">
+                <span class="fact-kicker">Core Architecture</span>
+                <span class="fact-val">Star Schemas · CTEs · Stored Procedures</span>
+              </div>
+              <div class="fact-box">
+                <span class="fact-kicker">BI Ecosystem</span>
+                <span class="fact-val">Power BI · Tableau · Looker · Streamlit</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tactile Annotated Note Board -->
+          <div class="notes-board reveal">
+            <div class="note-card note-card-a">
+              <span class="note-pin" aria-hidden="true"></span>
+              <span class="note-num">01 · MODELING</span>
+              <h3>Warehouse-First Thinking</h3>
+              <p>From <code>fact_order</code> &amp; role-playing <code>dim_date</code> tables in SQL Server to normalized ERDs—clean structure before the first chart.</p>
+            </div>
+
+            <div class="note-card note-card-b">
+              <span class="note-pin" aria-hidden="true"></span>
+              <span class="note-num">02 · PYTHON ETL</span>
+              <h3>Reproducible Pipelines</h3>
+              <p>Object-oriented EDA frameworks, Pandas/NumPy transformations, and SQLAlchemy + pyodbc ingestion built for repeatability.</p>
+            </div>
+
+            <div class="note-card note-card-c">
+              <span class="note-pin" aria-hidden="true"></span>
+              <span class="note-num">03 · IMPACT</span>
+              <h3>Decision-Ready BI</h3>
+              <p>Multi-currency export ledgers, smart-meter load analytics, and macroeconomic stories engineered for fast stakeholder action.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section hairline-top" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02 / EXPERIENCE</span>
+          <h2 class="section-title">Practical tracks &amp; <em class="serif-accent">client delivery</em>.</h2>
+        </div>
+
+        <div class="timeline" id="experience-list">
+          <!-- Populated cleanly via js/app.js from PORTFOLIO_DATA.experience -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase Section -->
+    <section class="section hairline-top" id="projects">
+      <div class="container">
+        <div class="projects-top reveal">
+          <div class="section-header mb-0">
+            <span class="section-index">03 / SELECTED WORK</span>
+            <h2 class="section-title">Featured <em class="serif-accent">projects &amp; dashboards</em>.</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category" id="project-filters">
+            <!-- Populated via js/app.js -->
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Populated via js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Tech Stack Section -->
+    <section class="section hairline-top" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">04 / CAPABILITIES</span>
+          <h2 class="section-title">Technical stack &amp; <em class="serif-accent">analytical toolkit</em>.</h2>
+        </div>
+
+        <div class="skills-bento" id="skills-grid">
+          <!-- Populated via js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section class="section hairline-top" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">05 / CREDENTIALS</span>
+          <h2 class="section-title">Education &amp; <em class="serif-accent">certifications</em>.</h2>
+        </div>
+
+        <div class="edu-layout" id="education-layout">
+          <!-- Populated via js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section hairline-top contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-glow" aria-hidden="true"></div>
+          <div class="contact-grid">
+            <div class="contact-left">
+              <span class="section-index">06 / CONTACT</span>
+              <h2 class="contact-title">Let’s turn complex data into <em class="serif-accent">measurable clarity</em>.</h2>
+              <p class="contact-desc">
+                Open to full-time <strong>Junior Data Analyst</strong>, <strong>BI Developer</strong>, and <strong>Data Engineering</strong> roles—as well as select freelance BI engagements. Reach out directly by email, phone, or any platform below.
+              </p>
+
+              <div class="contact-actions">
+                <a href="mailto:abdullaha97617621@gmail.com" class="btn btn-crimson">
+                  <span>Email Me</span>
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </a>
+                <button type="button" class="btn btn-outline" id="copy-email-btn" data-copy="abdullaha97617621@gmail.com">
+                  <span>Copy Email</span>
+                </button>
+                <button type="button" class="btn btn-ghost" id="contact-preview-cv">
+                  <span>Review CV</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-right">
+              <div class="contact-detail-list">
+                <div class="contact-detail-item">
+                  <span class="detail-label">Direct Email</span>
+                  <div class="detail-row">
+                    <a href="mailto:abdullaha97617621@gmail.com" class="detail-value">abdullaha97617621@gmail.com</a>
+                  </div>
+                </div>
+
+                <div class="contact-detail-item">
+                  <span class="detail-label">Phone / WhatsApp</span>
+                  <div class="detail-row">
+                    <a href="tel:+201010931066" class="detail-value">01010931066</a>
+                    <button type="button" class="copy-chip" id="copy-phone-btn" data-copy="01010931066">Copy</button>
+                  </div>
+                </div>
+
+                <div class="contact-detail-item">
+                  <span class="detail-label">Location &amp; Status</span>
+                  <span class="detail-value">Sadat City / Beheira, Egypt · Open to Work</span>
+                </div>
+              </div>
+
+              <div class="social-grid" aria-label="Professional Profiles">
+                <a href="https://www.linkedin.com/in/abdullahmohamed9" target="_blank" rel="noopener noreferrer" class="social-pill">
+                  <span>LinkedIn</span><span aria-hidden="true">↗</span>
+                </a>
+                <a href="https://github.com/abdullaha97617621-cmd" target="_blank" rel="noopener noreferrer" class="social-pill">
+                  <span>GitHub</span><span aria-hidden="true">↗</span>
+                </a>
+                <a href="https://khamsat.com/user/abdullahabuhussien99" target="_blank" rel="noopener noreferrer" class="social-pill">
+                  <span>Khamsat</span><span aria-hidden="true">↗</span>
+                </a>
+                <a href="https://mostaql.com/u/Abdulla7666" target="_blank" rel="noopener noreferrer" class="social-pill">
+                  <span>Mostaql</span><span aria-hidden="true">↗</span>
+                </a>
+                <a href="https://nafezly.com/u/AbdullahAboHussein" target="_blank" rel="noopener noreferrer" class="social-pill">
+                  <span>Nafezly</span><span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Abdullah Mohamed Abohessien. Built for speed &amp; clarity.</p>
+      <div class="footer-motto" aria-hidden="true">CLEAN • PREMIUM • TIMELESS</div>
+      <a href="#hero" class="footer-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" hidden>
+    <div class="modal-dialog modal-project-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow" id="modal-project-meta"></span>
+          <h2 class="modal-title" id="modal-project-title"></h2>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="icon-btn" id="modal-prev-project" aria-label="Previous project" title="Previous project (←)">←</button>
+          <button type="button" class="icon-btn" id="modal-next-project" aria-label="Next project" title="Next project (→)">→</button>
+          <button type="button" class="icon-btn modal-close" id="modal-close-project" aria-label="Close project modal" title="Close (Esc)">✕</button>
+        </div>
+      </div>
+
+      <div class="modal-body" id="modal-project-body">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- CV Preview Modal -->
+  <div class="modal-backdrop" id="cv-modal" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title" hidden>
+    <div class="modal-dialog modal-cv-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow">CURRICULUM VITAE · 3 PAGES</span>
+          <h2 class="modal-title" id="cv-modal-title">Abdullah Mohamed Abohessien — CV</h2>
+        </div>
+        <div class="modal-header-actions">
+          <a href="./assets/docs/Abdullah_Mohamed_Abohessien_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Open Tab</a>
+          <a href="./assets/docs/Abdullah_Mohamed_Abohessien_CV.pdf" download="Abdullah_Mohamed_Abohessien_CV.pdf" class="btn btn-crimson btn-sm">Download PDF</a>
+          <button type="button" class="icon-btn modal-close" id="modal-close-cv" aria-label="Close CV modal" title="Close (Esc)">✕</button>
+        </div>
+      </div>
+
+      <div class="cv-tabs" role="tablist" aria-label="CV view format">
+        <button type="button" class="cv-tab is-active" data-cv-tab="pdf" role="tab" aria-selected="true">Original PDF</button>
+        <button type="button" class="cv-tab" data-cv-tab="structured" role="tab" aria-selected="false">Quick-Scan Summary</button>
+      </div>
+
+      <div class="cv-modal-content">
+        <div class="cv-pane is-active" id="cv-pane-pdf">
+          <iframe src="./assets/docs/Abdullah_Mohamed_Abohessien_CV.pdf#view=FitH" title="Abdullah Mohamed Abohessien CV PDF" class="cv-iframe"></iframe>
+        </div>
+        <div class="cv-pane" id="cv-pane-structured" hidden>
+          <div class="cv-structured" id="cv-structured-body"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
